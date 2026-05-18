@@ -1,0 +1,8 @@
+{
+  "name": "GitPulse",
+  "description": "En moderne og visuell GitHub-repository-utforsker med et polert og teknisk brukergrensesnitt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
